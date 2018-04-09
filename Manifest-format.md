@@ -36,5 +36,7 @@ Each application has to provide all the following fields as part of its manifest
 
 ## Optional fields
 
+## Security related fields
+
 ### unsafe
 *(boolean)* setting `unsafe` to ``true`` will allow an app to break out of parts of its sandbox and interact with the underlying runtime through the ``components`` model.
