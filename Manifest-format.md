@@ -33,6 +33,15 @@ Every app package should contain a manifest file named `package.json`. It will t
 
 Each application has to provide all the following fields as part of its manifest:
 
+### main
+*(string)* which ``HTML`` document ought to be opened when ``tabby`` starts.
+
+You can specify just a filename (such as ``index.html``) or a path (relative to the directory where your `package.json` resides) here.
+
+### name 
+*(string)* the name of the application. This has to be a unique, lowercase, alpha-numeric name without spaces. It may include "." or "_" or "-" characters. It is otherwise opaque. 
+
+``name`` should be globally unique since ``tabby`` will store app's data under the directory named for ``name``.
 
 ## Optional fields
 
